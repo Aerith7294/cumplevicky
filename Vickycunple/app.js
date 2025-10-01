@@ -362,9 +362,8 @@ function anim(){
 	
 	// Crear degradado de fondo en el canvas
 let gradient = ctx.createLinearGradient(0, 0, w, h);
-gradient.addColorStop(0, "#006e6eff");
-gradient.addColorStop(0.5, "#db0000ff");
-gradient.addColorStop(1, "#004a9eff");
+gradient.addColorStop(0, "#97009cff");
+gradient.addColorStop(1, "#a10000ff");
 
 ctx.fillStyle = gradient;
 ctx.fillRect(0, 0, w, h);
